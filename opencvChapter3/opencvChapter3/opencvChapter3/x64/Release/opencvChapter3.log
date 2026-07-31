@@ -1,0 +1,10 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(538,5): warning MSB8028: The intermediate directory (opencvChapter3\x64\Release\) contains files shared from another project (opencvChapter2.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  opencvChapter_3.cpp
+  Generating code
+  2 of 86 functions ( 2.3%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  opencvChapter3.vcxproj -> C:\Users\soura\Documents\Visual Studio 2022\OPENCV\opencvChapter3\opencvChapter3\x64\Release\opencvChapter3.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
